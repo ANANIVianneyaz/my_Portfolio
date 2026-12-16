@@ -157,8 +157,14 @@
         .edu p { font-size:.8rem; color:var(--text-sec); }
 
         /* CONTACT */
-        .contact-item { display:flex; align-items:center; gap:16px; color:var(--text); text-decoration:none; font-size:.95rem; padding:16px 20px; background:var(--surface); border:1px solid var(--border); border-radius:10px; transition:.2s; margin-bottom:12px; }
-        .contact-item:hover { border-color:var(--accent); transform:translateX(4px); }
+        .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
+        .contact-left p { color:var(--text-sec); line-height:1.8; margin-bottom:24px; }
+        .contact-cta { display:inline-flex; align-items:center; gap:10px; background:var(--accent); color:#fff; padding:14px 32px; border-radius:10px; font-size:1rem; font-weight:600; text-decoration:none; transition:.2s; }
+        .contact-cta:hover { background:var(--accent-h); transform:translateY(-2px); }
+        .contact-items { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+        .contact-item { display:flex; align-items:center; gap:14px; color:var(--text); text-decoration:none; font-size:.9rem; padding:18px 20px; background:var(--surface); border:1px solid var(--border); border-radius:10px; transition:.2s; }
+        .contact-item:hover { border-color:var(--accent); transform:translateY(-2px); }
+        .contact-item i { font-size:1.1rem; width:20px; text-align:center; }
 
         /* FOOTER */
         .footer { padding:32px 0; border-top:1px solid var(--border); text-align:center; }
@@ -181,7 +187,8 @@
             .section-title { font-size:1.6rem; margin-bottom:32px; }
             .hero { padding:100px 0 60px; }
             .stats { grid-template-columns:repeat(2,1fr); gap:16px; }
-            .about-grid, .skills-grid, .proj-grid, .certs-grid, .vid-grid, .edu-grid { grid-template-columns:1fr; }
+            .about-grid, .skills-grid, .proj-grid, .certs-grid, .vid-grid, .edu-grid, .contact-grid { grid-template-columns:1fr; }
+            .contact-items { grid-template-columns:1fr; }
             .proj-imgs { grid-template-columns:1fr 1fr; gap:3px; }
             .proj-imgs.cols-3 { grid-template-columns:1fr 1fr; }
             .proj-imgs.cols-3 img:last-child:nth-child(odd) { grid-column:1/-1; max-height:200px; }
@@ -499,14 +506,19 @@
     <section class="section" id="contact">
         <div class="container">
             <h2 class="section-title">Contact<span class="accent">.</span></h2>
-            <p style="color:var(--text-sec);margin-bottom:32px;max-width:500px">Interesse par mon profil ? N'hesitez pas a me contacter.</p>
-            <div style="max-width:500px">
-                <a href="mailto:ananivianney80@gmail.com" class="contact-item"><i class="fas fa-envelope accent"></i> ananivianney80@gmail.com</a>
-                <a href="tel:+22901694968" class="contact-item"><i class="fas fa-phone accent"></i> 01 69 49 68 85</a>
-                <a href="https://wa.me/2290161086894" target="_blank" class="contact-item"><i class="fab fa-whatsapp" style="color:#22c55e"></i> WhatsApp</a>
-                <a href="https://www.linkedin.com/in/vianney-anani-1845882a2" target="_blank" class="contact-item"><i class="fab fa-linkedin" style="color:#3b82f6"></i> LinkedIn</a>
-                <a href="https://github.com/ANANIVianneyaz" target="_blank" class="contact-item"><i class="fab fa-github accent"></i> GitHub</a>
-                <div class="contact-item"><i class="fas fa-map-marker-alt accent"></i> Cotonou, Benin</div>
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <p>Interesse par mon profil ? Je suis ouvert aux opportunites en <strong style="color:var(--text)">securite offensive</strong>, <strong style="color:var(--text)">pentest</strong> et <strong style="color:var(--text)">DevSecOps</strong>. N'hesitez pas a me contacter.</p>
+                    <a href="mailto:ananivianney80@gmail.com" class="contact-cta"><i class="fas fa-envelope"></i> Envoyer un email</a>
+                </div>
+                <div class="contact-items">
+                    <a href="mailto:ananivianney80@gmail.com" class="contact-item"><i class="fas fa-envelope accent"></i> ananivianney80@gmail.com</a>
+                    <a href="tel:+22901694968" class="contact-item"><i class="fas fa-phone accent"></i> 01 69 49 68 85</a>
+                    <a href="https://wa.me/2290161086894" target="_blank" class="contact-item"><i class="fab fa-whatsapp" style="color:#22c55e"></i> WhatsApp</a>
+                    <a href="https://www.linkedin.com/in/vianney-anani-1845882a2" target="_blank" class="contact-item"><i class="fab fa-linkedin" style="color:#3b82f6"></i> LinkedIn</a>
+                    <a href="https://github.com/ANANIVianneyaz" target="_blank" class="contact-item"><i class="fab fa-github accent"></i> GitHub</a>
+                    <div class="contact-item"><i class="fas fa-map-marker-alt accent"></i> Cotonou, Benin</div>
+                </div>
             </div>
         </div>
     </section>
